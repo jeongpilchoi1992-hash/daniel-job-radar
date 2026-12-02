@@ -52,7 +52,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "listed on the employer's job board",
     "dead_runs": 0,
     "topics": [
@@ -127,7 +127,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "listed on the employer's job board",
     "dead_runs": 0,
     "topics": [
@@ -200,7 +200,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "listed on the employer's job board",
     "dead_runs": 0,
     "topics": [
@@ -274,7 +274,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "listed on the employer's job board",
     "dead_runs": 0,
     "topics": [
@@ -346,7 +346,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "link checked",
     "dead_runs": 0,
     "topics": [
@@ -360,80 +360,6 @@
      "angles": [
       "policy",
       "writing"
-     ],
-     "gaps": [
-      "legislative"
-     ],
-     "flags": [
-      "level_legislative"
-     ]
-    }
-   },
-   {
-    "id": "ai:daniel:7116328a64a8c7f3",
-    "source": "ai:daniel",
-    "level": "Congressional support agency",
-    "title": "Library Technician (Collections Specialist), VAR003479",
-    "org": "Library of Congress",
-    "location": "Washington, DC",
-    "url": "https://www.usajobs.gov/job/890771200",
-    "apply_url": "https://www.usajobs.gov/job/890771200",
-    "posted": "2026-10-29",
-    "closes": "2026-11-30",
-    "salary_text": "$70,623 - $91,815 per year (GS-9)",
-    "work_authorization": "Not stated in search results; Library of Congress positions generally require U.S. citizenship and a background check",
-    "summary": "This is a support job handling collections at the Library of Congress, a legislative-branch agency. It is currently open and could get Daniel into the agency that houses CRS. It does not use Daniel's political and policy strengths, so it only makes sense as a stepping stone into the legislative branch.",
-    "match": {
-     "score": 35,
-     "tags": [
-      "Congressional support agency"
-     ],
-     "ai": 25
-    },
-    "brief": {
-     "fit_summary": "This is a support job handling collections at the Library of Congress, a legislative-branch agency. It is currently open and could get Daniel into the agency that houses CRS. It does not use Daniel's political and policy strengths, so it only makes sense as a stepping stone into the legislative branch.",
-     "keywords": [
-      "Library Technician",
-      "Collections Specialist",
-      "Library of Congress",
-      "collections",
-      "inventory",
-      "records",
-      "customer service",
-      "attention to detail",
-      "legislative branch",
-      "OPM"
-     ],
-     "strategy": [
-      "Apply through the Library's official system (the posting carries OPM control number 890771200). Don't apply through the aggregator.",
-      "Frame IEM experience around materials and records: tracking medical supplies across six states, order-status reports, deliveries and conference supplies.",
-      "Mention the long-term interest in legislative-branch service and CRS in a cover letter or interview, not as the main pitch.",
-      "Read the posting's qualification questions closely, because Library of Congress self-assessments carry a lot of weight."
-     ],
-     "watch_outs": [
-      "The link is a third-party job board, and the official version is probably on USAJOBS or the Library's site. It may be excluded as a duplicate.",
-      "The work has little to do with elections or policy.",
-      "It probably pays at a lower GS level.",
-      "It may require a background investigation."
-     ],
-     "evidence": "Opening Date: October 29, 2026 Closing Date: November 30, 2026"
-    },
-    "found_on": "2026-10-30",
-    "unverified_runs": 0,
-    "verified_on": "2026-11-30",
-    "check": "link checked",
-    "dead_runs": 0,
-    "topics": [
-     "Policy & Legislative"
-    ],
-    "distance_mi": 26.0,
-    "resume_revision": "2026-11-02",
-    "resume": {
-     "score": 42,
-     "level": "Stretch",
-     "angles": [
-      "policy",
-      "logistics"
      ],
      "gaps": [
       "legislative"
@@ -495,7 +421,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "link checked",
     "dead_runs": 0,
     "topics": [
@@ -569,7 +495,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "link checked",
     "dead_runs": 0,
     "topics": [
@@ -640,7 +566,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "link checked",
     "dead_runs": 0,
     "topics": [
@@ -710,7 +636,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "link checked",
     "dead_runs": 0,
     "topics": [
@@ -791,7 +717,7 @@
     "found_on": "2026-10-30",
     "employer_type": "U.S. subsidiary of Korean conglomerate (CJ)",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "link checked",
     "dead_runs": 0
    },
@@ -845,7 +771,7 @@
     "found_on": "2026-10-30",
     "employer_type": "U.S. subsidiary of Korean conglomerate (SK)",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "listed on the employer's job board",
     "dead_runs": 0
    },
@@ -900,7 +826,7 @@
     "employer_type": "U.S. subsidiary of Korean conglomerate (Hyundai)",
     "unverified_runs": 0,
     "check": "link checked",
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "dead_runs": 0
    },
    {
@@ -954,7 +880,7 @@
     "found_on": "2026-10-30",
     "employer_type": "Global asset manager – Korea client coverage",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "link checked",
     "dead_runs": 0
    },
@@ -1010,9 +936,9 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "Global alternative asset manager – Seoul (fundraising/IR)",
-    "unverified_runs": 5,
-    "verified_on": "2026-11-27",
-    "check": "HTTP 429",
+    "unverified_runs": 0,
+    "verified_on": "2026-12-02",
+    "check": "listed on the employer's job board",
     "dead_runs": 0
    },
    {
@@ -1065,7 +991,7 @@
     "employer_type": "Global asset manager – Korea institutional coverage",
     "unverified_runs": 0,
     "check": "link checked",
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "dead_runs": 0
    },
    {
@@ -1120,7 +1046,7 @@
     "found_on": "2026-10-30",
     "employer_type": "U.S. subsidiary of Korean company (Hanwha)",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "link checked",
     "dead_runs": 0
    },
@@ -1172,7 +1098,7 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "Financial data firm – Korea/North Asia coverage",
-    "unverified_runs": 3,
+    "unverified_runs": 4,
     "verified_on": "2026-11-28",
     "check": "HTTP 429",
     "dead_runs": 0
@@ -1229,7 +1155,7 @@
     "found_on": "2026-10-30",
     "employer_type": "Korean sovereign wealth fund – U.S. office",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "link checked",
     "dead_runs": 0
    },
@@ -1286,7 +1212,7 @@
     "found_on": "2026-10-30",
     "employer_type": "International organization – IFC",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "link checked",
     "dead_runs": 0
    },
@@ -1341,7 +1267,7 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "International organization – IMF",
-    "unverified_runs": 1,
+    "unverified_runs": 2,
     "verified_on": "2026-11-29",
     "check": "HTTP 429",
     "dead_runs": 0
@@ -1394,7 +1320,7 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "International organization – IMF",
-    "unverified_runs": 1,
+    "unverified_runs": 2,
     "verified_on": "2026-11-29",
     "check": "HTTP 429",
     "dead_runs": 0
@@ -1449,7 +1375,7 @@
     "found_on": "2026-10-30",
     "employer_type": "Korea-based international climate fund",
     "unverified_runs": 0,
-    "verified_on": "2026-11-30",
+    "verified_on": "2026-12-02",
     "check": "link checked",
     "dead_runs": 0
    }
