@@ -936,7 +936,7 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "Global alternative asset manager – Seoul (fundraising/IR)",
-    "unverified_runs": 2,
+    "unverified_runs": 3,
     "verified_on": "2026-12-02",
     "check": "HTTP 429",
     "dead_runs": 0
@@ -1098,9 +1098,9 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "Financial data firm – Korea/North Asia coverage",
-    "unverified_runs": 6,
-    "verified_on": "2026-11-28",
-    "check": "HTTP 429",
+    "unverified_runs": 0,
+    "verified_on": "2026-12-04",
+    "check": "listed on the employer's job board",
     "dead_runs": 0
    },
    {
@@ -1267,7 +1267,7 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "International organization – IMF",
-    "unverified_runs": 4,
+    "unverified_runs": 5,
     "verified_on": "2026-11-29",
     "check": "HTTP 429",
     "dead_runs": 0
@@ -1320,7 +1320,7 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "International organization – IMF",
-    "unverified_runs": 4,
+    "unverified_runs": 5,
     "verified_on": "2026-11-29",
     "check": "HTTP 429",
     "dead_runs": 0
