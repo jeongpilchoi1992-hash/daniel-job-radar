@@ -716,9 +716,9 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "U.S. subsidiary of Korean conglomerate (CJ)",
-    "unverified_runs": 1,
-    "verified_on": "2026-12-04",
-    "check": "HTTP 508",
+    "unverified_runs": 0,
+    "verified_on": "2026-12-05",
+    "check": "link checked",
     "dead_runs": 0
    },
    {
@@ -936,7 +936,7 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "Global alternative asset manager – Seoul (fundraising/IR)",
-    "unverified_runs": 4,
+    "unverified_runs": 5,
     "verified_on": "2026-12-02",
     "check": "HTTP 429",
     "dead_runs": 0
@@ -1045,9 +1045,9 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "U.S. subsidiary of Korean company (Hanwha)",
-    "unverified_runs": 1,
-    "verified_on": "2026-12-04",
-    "check": "HTTP 508",
+    "unverified_runs": 0,
+    "verified_on": "2026-12-05",
+    "check": "link checked",
     "dead_runs": 0
    },
    {
@@ -1267,9 +1267,9 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "International organization – IMF",
-    "unverified_runs": 6,
-    "verified_on": "2026-11-29",
-    "check": "HTTP 429",
+    "unverified_runs": 0,
+    "verified_on": "2026-12-05",
+    "check": "listed on the employer's job board",
     "dead_runs": 0
    },
    {
@@ -1320,9 +1320,9 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "International organization – IMF",
-    "unverified_runs": 6,
-    "verified_on": "2026-11-29",
-    "check": "HTTP 429",
+    "unverified_runs": 0,
+    "verified_on": "2026-12-05",
+    "check": "listed on the employer's job board",
     "dead_runs": 0
    },
    {
