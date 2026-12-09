@@ -52,7 +52,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "listed on the employer's job board",
     "dead_runs": 0,
     "topics": [
@@ -127,7 +127,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "listed on the employer's job board",
     "dead_runs": 0,
     "topics": [
@@ -200,7 +200,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "listed on the employer's job board",
     "dead_runs": 0,
     "topics": [
@@ -274,7 +274,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "listed on the employer's job board",
     "dead_runs": 0,
     "topics": [
@@ -346,7 +346,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "link checked",
     "dead_runs": 0,
     "topics": [
@@ -421,7 +421,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "link checked",
     "dead_runs": 0,
     "topics": [
@@ -444,76 +444,6 @@
      "flags": [
       "level_legislative"
      ]
-    }
-   },
-   {
-    "id": "ai:daniel:0e8860c9b7d9dbd0",
-    "source": "ai:daniel",
-    "level": "Regional transportation authority",
-    "title": "Regional Transportation Planner",
-    "org": "Northern Virginia Transportation Authority (NVTA)",
-    "location": "Fairfax, VA",
-    "url": "https://thenovaauthority.org/careers/regional-transportation-planner",
-    "apply_url": "https://thenovaauthority.org/careers/regional-transportation-planner",
-    "posted": null,
-    "closes": null,
-    "salary_text": "Starting at $95,000 (dependent on qualifications and experience)",
-    "work_authorization": "Not stated",
-    "summary": "This job helps build NVTA's Six Year Program of regional transportation funding: reviewing project applications, working with local governments, supporting public engagement and tracking federal CMAQ and RSTP funds. His work helping counties update COVID-19 emergency grant applications touches the application side, but this is a technical planning job, so it's a stretch.",
-    "match": {
-     "score": 37,
-     "tags": [
-      "Regional transportation authority"
-     ],
-     "ai": 30
-    },
-    "brief": {
-     "fit_summary": "This job helps build NVTA's Six Year Program of regional transportation funding: reviewing project applications, working with local governments, supporting public engagement and tracking federal CMAQ and RSTP funds. His work helping counties update COVID-19 emergency grant applications touches the application side, but this is a technical planning job, so it's a stretch.",
-     "keywords": [
-      "Six Year Program",
-      "transportation programming",
-      "project applications",
-      "coordinate with project applicants",
-      "public engagement",
-      "CMAQ",
-      "RSTP",
-      "federal funding programs",
-      "regional planning",
-      "evaluation"
-     ],
-     "strategy": [
-      "Frame his federal funding program work, FEMA Public Assistance onboarding and data (2019 to 2020) and helping counties update COVID-19 emergency grant applications (2020), as experience with how federal funding programs run.",
-      "Stress coordinating with many local jurisdictions and with the public.",
-      "Read NVTA's TransAction plan and the most recent Six Year Program before writing the cover letter."
-     ],
-     "watch_outs": [
-      "Likely expects a planning or engineering degree and transportation planning experience; his degree is an M.A. in Global Affairs, so he may not qualify.",
-      "No posting date or deadline in the results, so it may be old. Verify on NVTA's site.",
-      "Technical and analytical work, with limited daily contact with the public."
-     ],
-     "evidence": "NVTA is seeking a highly motivated Regional Transportation Planner ... Starting at $95,000"
-    },
-    "found_on": "2026-10-30",
-    "unverified_runs": 0,
-    "verified_on": "2026-12-07",
-    "check": "may have closed: HTTP 404",
-    "dead_runs": 1,
-    "topics": [
-     "Emergency Management",
-     "Grants & Budget",
-     "Communications & Outreach"
-    ],
-    "distance_mi": 11.2,
-    "resume_revision": "2026-11-02",
-    "resume": {
-     "score": 42,
-     "level": "Stretch",
-     "angles": [
-      "intergov",
-      "community"
-     ],
-     "gaps": [],
-     "flags": []
     }
    },
    {
@@ -566,7 +496,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "link checked",
     "dead_runs": 0,
     "topics": [
@@ -636,7 +566,7 @@
     },
     "found_on": "2026-10-30",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "link checked",
     "dead_runs": 0,
     "topics": [
@@ -717,7 +647,7 @@
     "found_on": "2026-10-30",
     "employer_type": "U.S. subsidiary of Korean conglomerate (CJ)",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "link checked",
     "dead_runs": 0
    },
@@ -771,7 +701,7 @@
     "found_on": "2026-10-30",
     "employer_type": "U.S. subsidiary of Korean conglomerate (SK)",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "listed on the employer's job board",
     "dead_runs": 0
    },
@@ -826,7 +756,7 @@
     "employer_type": "U.S. subsidiary of Korean conglomerate (Hyundai)",
     "unverified_runs": 0,
     "check": "link checked",
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "dead_runs": 0
    },
    {
@@ -880,7 +810,7 @@
     "found_on": "2026-10-30",
     "employer_type": "Global asset manager – Korea client coverage",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "link checked",
     "dead_runs": 0
    },
@@ -936,7 +866,7 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "Global alternative asset manager – Seoul (fundraising/IR)",
-    "unverified_runs": 3,
+    "unverified_runs": 4,
     "verified_on": "2026-12-06",
     "check": "HTTP 429",
     "dead_runs": 0
@@ -991,7 +921,7 @@
     "employer_type": "Global asset manager – Korea institutional coverage",
     "unverified_runs": 0,
     "check": "link checked",
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "dead_runs": 0
    },
    {
@@ -1046,7 +976,7 @@
     "found_on": "2026-10-30",
     "employer_type": "U.S. subsidiary of Korean company (Hanwha)",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "link checked",
     "dead_runs": 0
    },
@@ -1099,7 +1029,7 @@
     "found_on": "2026-10-30",
     "employer_type": "Financial data firm – Korea/North Asia coverage",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "listed on the employer's job board",
     "dead_runs": 0
    },
@@ -1155,7 +1085,7 @@
     "found_on": "2026-10-30",
     "employer_type": "Korean sovereign wealth fund – U.S. office",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "link checked",
     "dead_runs": 0
    },
@@ -1212,7 +1142,7 @@
     "found_on": "2026-10-30",
     "employer_type": "International organization – IFC",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "link checked",
     "dead_runs": 0
    },
@@ -1267,9 +1197,9 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "International organization – IMF",
-    "unverified_runs": 2,
-    "verified_on": "2026-12-06",
-    "check": "HTTP 429",
+    "unverified_runs": 0,
+    "verified_on": "2026-12-09",
+    "check": "listed on the employer's job board",
     "dead_runs": 0
    },
    {
@@ -1320,9 +1250,9 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "International organization – IMF",
-    "unverified_runs": 2,
-    "verified_on": "2026-12-06",
-    "check": "HTTP 429",
+    "unverified_runs": 0,
+    "verified_on": "2026-12-09",
+    "check": "listed on the employer's job board",
     "dead_runs": 0
    },
    {
@@ -1375,7 +1305,7 @@
     "found_on": "2026-10-30",
     "employer_type": "Korea-based international climate fund",
     "unverified_runs": 0,
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-09",
     "check": "link checked",
     "dead_runs": 0
    }
