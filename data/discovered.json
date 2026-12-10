@@ -866,9 +866,9 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "Global alternative asset manager – Seoul (fundraising/IR)",
-    "unverified_runs": 4,
-    "verified_on": "2026-12-06",
-    "check": "HTTP 429",
+    "unverified_runs": 0,
+    "verified_on": "2026-12-09",
+    "check": "listed on the employer's job board",
     "dead_runs": 0
    },
    {
@@ -1250,9 +1250,9 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "International organization – IMF",
-    "unverified_runs": 0,
+    "unverified_runs": 1,
     "verified_on": "2026-12-09",
-    "check": "listed on the employer's job board",
+    "check": "HTTP 429",
     "dead_runs": 0
    },
    {
