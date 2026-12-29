@@ -1,76 +1,6 @@
 {
  "daniel": {
-  "jobs": [
-   {
-    "id": "ai:daniel:d7e500d01abc3129",
-    "source": "ai:daniel",
-    "level": "U.S. House – personal office",
-    "title": "Legislative Correspondent",
-    "org": "Office of a U.S. House Member (unnamed 'Moderate Northeast Democrat'), via House Democrats Resume Bank",
-    "location": "Washington, DC",
-    "url": "https://resumebank.domewatch.us/jobs/993941",
-    "apply_url": "https://resumebank.domewatch.us/jobs/993941",
-    "posted": null,
-    "closes": "2026-12-28",
-    "salary_text": "",
-    "work_authorization": "Not stated",
-    "summary": "This is a DC-based Legislative Correspondent opening in a moderate Democratic House office, accepting applications until December 28, 2026. It fits Daniel's policy knowledge, but the posting says it is not entry level and strongly prefers Hill experience, which Daniel doesn't have.",
-    "match": {
-     "score": 37,
-     "tags": [
-      "U.S. House – personal office"
-     ],
-     "ai": 15
-    },
-    "brief": {
-     "fit_summary": "This is a DC-based Legislative Correspondent opening in a moderate Democratic House office, accepting applications until December 28, 2026. It fits Daniel's policy knowledge, but the posting says it is not entry level and strongly prefers Hill experience, which Daniel doesn't have.",
-     "keywords": [
-      "Legislative Correspondent",
-      "exceptional writing, editing, and multitasking skills",
-      "detail-oriented",
-      "dynamic",
-      "Previous Capitol Hill experience",
-      "resume, a cover letter, and three references",
-      "Washington, D.C."
-     ],
-     "strategy": [
-      "Send one PDF (resume, cover letter, 3 references) to Jobs@mail.house.gov with the subject line 'Full Name – Legislative Correspondent', exactly as the posting instructs.",
-      "Make up for the lack of Hill experience with the policy work on his resume: tracking states' Rural Health Transformation Program rollout since November 2025, FEMA programs and state public health response, plus his proposal writing.",
-      "Pitch Daniel as a moderate, pragmatic communicator to match the office's description of itself."
-     ],
-     "watch_outs": [
-      "The posting says it is not an entry-level position and strongly prefers previous Capitol Hill experience, so this is a stretch for Daniel.",
-      "The office isn't named. Other listings appear on the same page, so check that the deadline and title shown match this posting before applying.",
-      "This is a partisan (Democratic) office."
-     ],
-     "evidence": "Legislative Correspondent – apply before December 28, 2026"
-    },
-    "found_on": "2026-10-30",
-    "unverified_runs": 0,
-    "verified_on": "2026-12-28",
-    "check": "link checked",
-    "dead_runs": 0,
-    "topics": [
-     "Policy & Legislative"
-    ],
-    "distance_mi": 26.0,
-    "resume_revision": "2026-11-02",
-    "resume": {
-     "score": 51,
-     "level": "Possible",
-     "angles": [
-      "policy",
-      "writing"
-     ],
-     "gaps": [
-      "legislative"
-     ],
-     "flags": [
-      "level_legislative"
-     ]
-    }
-   }
-  ],
+  "jobs": [],
   "last_run": "2026-10-30",
   "neogov_agencies": [],
   "imported": []
@@ -128,9 +58,9 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "International organization – IMF",
-    "unverified_runs": 17,
-    "verified_on": "2026-12-20",
-    "check": "HTTP 429",
+    "unverified_runs": 0,
+    "verified_on": "2026-12-29",
+    "check": "listed on the employer's job board",
     "dead_runs": 0
    },
    {
@@ -181,7 +111,7 @@
     },
     "found_on": "2026-10-30",
     "employer_type": "International organization – IMF",
-    "unverified_runs": 17,
+    "unverified_runs": 18,
     "verified_on": "2026-12-20",
     "check": "HTTP 429",
     "dead_runs": 0
